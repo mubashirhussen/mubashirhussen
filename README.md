@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:120078,45:7B2FF7,100:00D4FF&height=240&section=header&text=Sheik%20Mubashir%20Hussen&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20AI%20%26%20DATA&descAlignY=59&descSize=17" width="100%" alt="Animated neon header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:120078,45:7B2FF7,100:00D4FF&height=240&section=header&text=Sheik%20Mubashir%20Hussen&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20AI%20AND%20DATA&descAlignY=59&descSize=17" width="100%" alt="Animated neon header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=850&color=00E7FF&center=true&vCenter=true&width=560&lines=Building+AI-powered+products;Full-stack+%7C+Data+%7C+Cloud;Python+%E2%80%A2+FastAPI+%E2%80%A2+React" alt="Animated introduction" />
 
