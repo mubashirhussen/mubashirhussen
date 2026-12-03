@@ -1,49 +1,35 @@
-# Hi, I'm Sheik Mubashir Hussen 👋
+<div align="center">
 
-I'm a Computer Science and Engineering graduate focused on software development, full-stack applications, and AI/ML. I enjoy building useful products, designing REST APIs, and applying data science and NLP to real-world problems.
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:120078,45:7B2FF7,100:00D4FF&height=240&section=header&text=Sheik%20Mubashir%20Hussen&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20AI%20%26%20DATA&descAlignY=59&descSize=17" width="100%" alt="Animated neon header" />
 
-- 🎓 B.Tech in Computer Science and Engineering, Sasi Institute of Technology and Engineering
-- 🤖 Interested in AI, NLP, backend development, and cloud technologies
-- 🌐 Explore my [portfolio](https://mubashirhussen-my-portfolio.vercel.app/)
-- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/mubashir-hussen-sk-7b3453294/)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=850&color=00E7FF&center=true&vCenter=true&width=560&lines=Building+AI-powered+products;Full-stack+%7C+Data+%7C+Cloud;Python+%E2%80%A2+FastAPI+%E2%80%A2+React" alt="Animated introduction" />
 
-## Technical Skills
+<br />
 
-- **Languages:** Python, Java, SQL, C, JavaScript
-- **Backend & APIs:** FastAPI, Flask, Node.js, Express.js, REST APIs
-- **Frontend:** React, HTML5, CSS3, responsive UI
-- **Data & AI/ML:** Pandas, NumPy, Matplotlib, Seaborn, Apache Spark, NLP, TF-IDF, Sentence Transformers, cosine similarity, named entity recognition (NER)
-- **Databases:** MySQL, MongoDB, PostgreSQL
-- **Cloud & DevOps:** AWS Lambda, API Gateway, Google Cloud, Azure Data Factory, Azure Databricks, Docker
-- **Tools:** Git, GitHub, Postman, VS Code, Jupyter Notebook
+<a href="https://mubashirhussen-my-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mubashir-hussen-sk-7b3453294/"><img src="https://img.shields.io/badge/LinkedIn-7B2FF7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/mubashirhussen"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-## Featured Projects
+</div>
 
-### [GuardianMail AI](https://github.com/mubashirhussen/GuardianMail-AI)
-An AI-powered email security and threat-intelligence platform designed to analyze suspicious emails and provide explainable risk reports. Built with Python, FastAPI, React, MongoDB, Celery, Redis, and Docker.
+## ⚡ Tech Stack
 
-### [Insta-Share](https://github.com/mubashirhussen/Instashare) · [Live demo](https://instashare-olive.vercel.app)
-A responsive social application featuring authentication, profiles, posts, stories, reels, messaging, and notifications.
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,html,css,mongodb,mysql,postgres,docker,aws,gcp,azure,git,github,postman,vscode&perline=9&theme=dark" alt="Technology icons" />
+</div>
 
-### [AI Resume Screening](https://github.com/mubashirhussen/resume_screening)
-An NLP-based resume screening and ranking system that extracts candidate information and compares resumes with job requirements using TF-IDF, Sentence Transformers, cosine similarity, and NER.
+<p align="center"><b>FastAPI · Flask · REST APIs · Pandas · NumPy · Apache Spark · NLP · TF-IDF · Sentence Transformers</b></p>
 
-## Experience
+## 🚀 Featured Projects
 
-- **Data Science Intern — CITD:** Worked on data cleaning and validation, semantic similarity models, and data visualization using Python, Pandas, NumPy, Matplotlib, and Seaborn.
-- **AI Annotation Specialist Intern — TAO Digital Solutions:** Contributed to data annotation, dataset validation, and preparation of training data for AI/ML workflows.
+<div align="center">
+<a href="https://github.com/mubashirhussen/GuardianMail-AI"><img src="https://img.shields.io/badge/GuardianMail_AI-Email_Security-7B2FF7?style=for-the-badge&logo=gmail&logoColor=white" alt="GuardianMail AI" /></a>
+<a href="https://github.com/mubashirhussen/Instashare"><img src="https://img.shields.io/badge/Insta--Share-Social_App-00A8E8?style=for-the-badge&logo=instagram&logoColor=white" alt="Insta-Share" /></a>
+<a href="https://github.com/mubashirhussen/resume_screening"><img src="https://img.shields.io/badge/Resume_Screening-NLP_%26_ML-00B894?style=for-the-badge&logo=python&logoColor=white" alt="AI Resume Screening" /></a>
+</div>
 
-## Education & Highlights
+<p align="center"><a href="https://instashare-olive.vercel.app">🌐 Try Insta-Share live</a></p>
 
-- **B.Tech, Computer Science and Engineering** — Sasi Institute of Technology and Engineering, 2022–2026
-- Google Cloud Swag winner — Legend Tier (Season 2) and Novice Tier (Season 1)
-- Finalist in a national-level hackathon focused on DevOps and AWS deployment
-- Gold Certificate, CCBP 4.0 Intensive — FutureSkills Prime and Nasscom
-
-## Certifications
-
-Google Cloud Agentic Applications · Serverless Computing (NIT Andhra Pradesh) · AI Skills (EY, Microsoft, and IBM)
-
-## Find me online
-
-[GitHub](https://github.com/mubashirhussen) · [LinkedIn](https://www.linkedin.com/in/mubashir-hussen-sk-7b3453294/) · [Portfolio](https://mubashirhussen-my-portfolio.vercel.app/)
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B2FF7,100:120078&height=120&section=footer&animation=twinkling" width="100%" alt="Animated neon footer" />
+</div>
